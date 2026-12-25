@@ -19,7 +19,7 @@ function fotografie_customize_register( $wp_customize ) {
 			// Add Theme instruction, Support Forum, Changelog, Donate link, Review, Facebook, Twitter, Google+, Pinterest links.
 			$important_links = array(
 				'theme_instructions' => array(
-					'link'  => esc_url( 'https://catchthemes.com/theme-instructions/fotografie/' ),
+					'link'  => esc_url( 'https://catchthemes.com/themes/fotografie/#theme-instructions' ),
 					'text'  => esc_html__( 'Theme Instructions', 'fotografie' ),
 					),
 				'support' => array(
@@ -27,7 +27,7 @@ function fotografie_customize_register( $wp_customize ) {
 					'text'  => esc_html__( 'Support', 'fotografie' ),
 					),
 				'changelog' => array(
-					'link'  => esc_url( 'https://catchthemes.com/changelogs/fotografie-theme/' ),
+					'link'  => esc_url( 'https://catchthemes.com/themes/fotografie/#changelog' ),
 					'text'  => esc_html__( 'Changelog', 'fotografie' ),
 					),
 				'facebook' => array(

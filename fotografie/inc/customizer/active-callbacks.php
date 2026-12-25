@@ -2,16 +2,16 @@
 /**
  * Active callbacks for Theme/Customzer Options
  *
- * @package Catch Themes
+ * @package Fotografie
  * @subpackage Fotografie Pro
- * @since Fotografie Pro 1.1
+ * @since Fotografie 1.1
  */
 
 if( ! function_exists( 'fotografie_is_featured_content_active' ) ) :
 	/**
 	* Return true if featured content is active
 	*
-	* @since Fotografie Pro 1.1
+	* @since Fotografie 1.1
 	*/
 	function fotografie_is_featured_content_active( $control ) {
 		global $wp_query;
@@ -32,7 +32,7 @@ if ( ! function_exists( 'fotografie_is_hero_content_active' ) ) :
 	/**
 	* Return true if hero content is active
 	*
-	* @since Fotografie Pro 1.1
+	* @since Fotografie 1.1
 	*/
 	function fotografie_is_hero_content_active( $control ) {
 		global $wp_query;

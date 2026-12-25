@@ -2,7 +2,7 @@
 /**
  * Add Featured Content options
  *
- * @package Catch Themes
+ * @package Fotografie
  * @subpackage Fotografie Pro
  * @since Fotografie 1.1
  */

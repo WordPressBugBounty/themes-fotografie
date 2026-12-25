@@ -310,7 +310,7 @@ if ( ! function_exists( 'fotografie_truncate_phrase' ) ) :
 	 *
 	 * If the first `$max_characters` of the string does not contain a space character, an empty string will be returned.
 	 *
-	 * @since NepalBuzz 1.0
+	 * @since Fotografie 1.1
 	 *
 	 * @param string $text            A string to be shortened.
 	 * @param integer $max_characters The maximum number of characters to return.
@@ -340,7 +340,7 @@ if ( ! function_exists( 'fotografie_get_the_content_limit' ) ) :
 	 *
 	 * Strips out tags and shortcodes, limits the output to `$max_char` characters, and appends an ellipsis and more link to the end.
 	 *
-	 * @since NepalBuzz 1.0
+	 * @since Fotografie 1.1
 	 *
 	 * @param integer $max_characters The maximum number of characters to return.
 	 * @param string  $more_link_text Optional. Text of the more link. Default is "(more...)".

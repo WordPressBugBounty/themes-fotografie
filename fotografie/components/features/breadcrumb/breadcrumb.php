@@ -2,7 +2,7 @@
 /**
  * Displays Breadcrumb
  *
- * @package CatchThemes
+ * @package Fotografie
  * @subpackage Fotografie
  * @since 1.0
  * @version 1.0
